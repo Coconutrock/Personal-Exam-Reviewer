@@ -550,62 +550,70 @@ const state = {
 // --- DOM REFERENCES ---
 const elements = {
     // Stats Header
-    readinessBar: document.getElementById('readiness-bar'),
-    readinessValue: document.getElementById('readiness-value'),
-    quizAvgValue: document.getElementById('quiz-avg-value'),
-    testsTakenCount: document.getElementById('tests-taken-count'),
-    tabDashBtn: document.getElementById('tab-dash-btn'),
-    tabStudyBtn: document.getElementById('tab-study-btn'),
+    get readinessBar() { return document.getElementById('readiness-bar'); },
+    get readinessValue() { return document.getElementById('readiness-value'); },
+    get quizAvgValue() { return document.getElementById('quiz-avg-value'); },
+    get testsTakenCount() { return document.getElementById('tests-taken-count'); },
+    get tabDashBtn() { return document.getElementById('tab-dash-btn'); },
+    get tabStudyBtn() { return document.getElementById('tab-study-btn'); },
 
     // Tab Views
-    viewDashboard: document.getElementById('view-dashboard'),
-    viewStudy: document.getElementById('view-study'),
-    scoreLogCard: document.getElementById('score-log-card'),
-    attemptsLogTbody: document.getElementById('attempts-log-tbody'),
-    btnResetScores: document.getElementById('btn-reset-scores'),
-    btnPrintGuide: document.getElementById('btn-print-guide'),
+    get viewDashboard() { return document.getElementById('view-dashboard'); },
+    get viewStudy() { return document.getElementById('view-study'); },
+    get scoreLogCard() { return document.getElementById('score-log-card'); },
+    get attemptsLogTbody() { return document.getElementById('attempts-log-tbody'); },
+    get btnResetScores() { return document.getElementById('btn-reset-scores'); },
+    get btnPrintGuide() { return document.getElementById('btn-print-guide'); },
 
     // High Scores
-    scoreCh6: document.getElementById('score-ch6'),
-    scoreCh7: document.getElementById('score-ch7'),
-    scoreCh9: document.getElementById('score-ch9'),
-    scoreMock: document.getElementById('score-mock'),
+    get scoreCh6() { return document.getElementById('score-ch6'); },
+    get scoreCh7() { return document.getElementById('score-ch7'); },
+    get scoreCh9() { return document.getElementById('score-ch9'); },
+    get scoreMock() { return document.getElementById('score-mock'); },
 
     // Quiz Overlay Player
-    quizPlayer: document.getElementById('quiz-player'),
-    activeQuizScope: document.getElementById('active-quiz-scope'),
-    quizTimerText: document.getElementById('quiz-timer-text'),
-    quizProgressTextNum: document.getElementById('quiz-current-num'),
-    quizProgressTextTotal: document.getElementById('quiz-total-num'),
-    quizProgressBar: document.getElementById('quiz-progress-bar'),
-    quizQuestionText: document.getElementById('quiz-question-text'),
-    quizOptionsContainer: document.getElementById('quiz-options-container'),
-    quizExplanationPanel: document.getElementById('quiz-explanation-panel'),
-    quizExplanationText: document.getElementById('quiz-explanation-text'),
-    btnQuitQuiz: document.getElementById('btn-quit-quiz'),
-    btnNextQuestion: document.getElementById('btn-next-question'),
+    get quizPlayer() { return document.getElementById('quiz-player'); },
+    get activeQuizScope() { return document.getElementById('active-quiz-scope'); },
+    get quizTimerText() { return document.getElementById('quiz-timer-text'); },
+    get quizProgressTextNum() { return document.getElementById('quiz-current-num'); },
+    get quizProgressTextTotal() { return document.getElementById('quiz-total-num'); },
+    get quizProgressBar() { return document.getElementById('quiz-progress-bar'); },
+    get quizQuestionText() { return document.getElementById('quiz-question-text'); },
+    get quizOptionsContainer() { return document.getElementById('quiz-options-container'); },
+    get quizExplanationPanel() { return document.getElementById('quiz-explanation-panel'); },
+    get quizExplanationText() { return document.getElementById('quiz-explanation-text'); },
+    get btnQuitQuiz() { return document.getElementById('btn-quit-quiz'); },
+    get btnNextQuestion() { return document.getElementById('btn-next-question'); },
 
     // Quiz Score Result Overlay
-    quizScoreOverlay: document.getElementById('quiz-score'),
-    scoreGradeTitle: document.getElementById('score-grade-title'),
-    scorePctValue: document.getElementById('score-pct-value'),
-    scoreFractionValue: document.getElementById('score-fraction-value'),
-    scoreScopeLabel: document.getElementById('score-scope-label'),
-    scoreTimeElapsed: document.getElementById('score-time-elapsed'),
-    scoreCorrectCount: document.getElementById('score-correct-count'),
-    scoreIncorrectCount: document.getElementById('score-incorrect-count'),
-    btnCloseScore: document.getElementById('btn-close-score')
+    get quizScoreOverlay() { return document.getElementById('quiz-score'); },
+    get scoreGradeTitle() { return document.getElementById('score-grade-title'); },
+    get scorePctValue() { return document.getElementById('score-pct-value'); },
+    get scoreFractionValue() { return document.getElementById('score-fraction-value'); },
+    get scoreScopeLabel() { return document.getElementById('score-scope-label'); },
+    get scoreTimeElapsed() { return document.getElementById('score-time-elapsed'); },
+    get scoreCorrectCount() { return document.getElementById('score-correct-count'); },
+    get scoreIncorrectCount() { return document.getElementById('score-incorrect-count'); },
+    get btnCloseScore() { return document.getElementById('btn-close-score'); }
 };
 
 // --- INITIALIZE APP ---
-window.addEventListener('DOMContentLoaded', () => {
+function init() {
     loadScoresAndHistory();
     setupEventListeners();
     updateDashboardUI();
     
     // Lucide Icon activation
-    lucide.createIcons();
-});
+    if (typeof lucide !== 'undefined') {
+        lucide.createIcons();
+    }
+}
+
+if (document.readyState === 'loading') {
+    window.addEventListener('DOMContentLoaded', init);
+} else {
+    init();
+}
 
 // --- LOCAL STORAGE LOADER ---
 function loadScoresAndHistory() {
@@ -945,8 +953,9 @@ function finishQuizSession() {
     // Hide Player, show Score Screen
     elements.quizPlayer.style.display = 'none';
     elements.quizScoreOverlay.style.display = 'flex';
-    
-    lucide.createIcons();
+    if (typeof lucide !== 'undefined') {
+        lucide.createIcons();
+    }
 }
 
 function quitActiveQuiz() {
