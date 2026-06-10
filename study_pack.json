@@ -1,0 +1,261 @@
+{
+  "version": "1.0",
+  "date": "2026-06-11T03:00:00.000Z",
+  "reviews": {
+    "0420_ch06_accessible_pdf_3079154": {
+      "id": "0420_ch06_accessible_pdf_3079154",
+      "name": "0420_ch06_accessible.pdf",
+      "mastery": "reviewing",
+      "notes": "Chapter 6: E-commerce Marketing and Advertising\n\nKey Focus Areas:\n- The consumer decision-making process consists of 5 stages: Awareness of need, Search for information, Evaluation of alternatives, Purchase decision, and Post-purchase contact.\n- Trust and Utility are the two foundational pillars shaping a customer's online purchase decision.\n- Online marketing channels include Search Engine Marketing (SEM), Search Engine Optimization (SEO), Display Ads, E-mail marketing, and Affiliate campaigns.\n- Modern search is changing rapidly with AI Modes, Knowledge Panels, and Zero-Click searches.\n- Click fraud, ad fraud, and ad blockers remain key industrial challenges in online display marketing.",
+      "concepts": [
+        {
+          "id": "ch6_c1",
+          "term": "Clickstream Behavior",
+          "definition": "The digital trail that consumers establish as they move about the web during their shopping journey."
+        },
+        {
+          "id": "ch6_c2",
+          "term": "Behavioral Targeting",
+          "definition": "Using the online and offline behavior of consumers to adjust the advertising messages delivered to them online."
+        },
+        {
+          "id": "ch6_c3",
+          "term": "Freemium",
+          "definition": "A pricing strategy where users are offered a basic service for free, but must pay for premium features or add-on services."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ch6_q1",
+          "question": "Which two factors are identified as the most important in shaping a consumer's decision to purchase online?",
+          "options": [
+            "Brand name and social emulation",
+            "Utility and trust",
+            "Latency and website usability",
+            "Demographics and product pricing"
+          ],
+          "correct": "B",
+          "explanation": "According to Chapter 6 (Slide 19), utility (better prices, convenience, speed) and trust (perception of credibility, Honesty, delivery reputation) are the two most critical factors."
+        },
+        {
+          "id": "ch6_q2",
+          "question": "Which stage of the consumer decision process does online search engine marketing (SEM) primarily support?",
+          "options": [
+            "Post-purchase contact",
+            "Awareness of need",
+            "Evaluation of alternatives",
+            "Search for more information"
+          ],
+          "correct": "D",
+          "explanation": "In the five-stage consumer decision process (Slide 8), search engine marketing is highly effective for the second stage, 'Search for more information', helping intentional and goal-oriented shoppers find vendors."
+        },
+        {
+          "id": "ch6_q3",
+          "question": "What is the primary difference between behavioral targeting and retargeting?",
+          "options": [
+            "Behavioral targeting uses demographic data, while retargeting uses geographical data.",
+            "Behavioral targeting adjusts messages based on consumer behavior, while retargeting displays similar ads to individuals across multiple websites.",
+            "Behavioral targeting is offline-only, while retargeting is online-only.",
+            "Behavioral targeting is free, while retargeting uses real-time bidding."
+          ],
+          "correct": "B",
+          "explanation": "Slide 40 notes that behavioral targeting uses online and offline behavior to adjust advertising messages, whereas retargeting refers to showing the same or similar ads to individuals across multiple websites."
+        },
+        {
+          "id": "ch6_q4",
+          "question": "Which pricing strategy involves creating multiple versions of information goods and selling them to different segments at different prices?",
+          "options": [
+            "Dynamic pricing",
+            "Bundling",
+            "Versioning",
+            "Price discrimination"
+          ],
+          "correct": "C",
+          "explanation": "Slide 43 defines versioning as creating multiple versions of information goods and selling essentially the same product to different market segments at different prices."
+        },
+        {
+          "id": "ch6_q5",
+          "question": "What is a 'Data Lake'?",
+          "options": [
+            "A subset of a data warehouse in which summarized data is placed.",
+            "A relational database that organizes data into two-dimensional tables.",
+            "A repository of raw, unstructured or structured data that has not yet been analyzed.",
+            "A transactional database used solely for shopping cart logs."
+          ],
+          "correct": "C",
+          "explanation": "Slide 52 defines a data lake as a repository of raw unstructured or structured data that has not yet been analyzed."
+        }
+      ]
+    },
+    "0513_ch07_accessible_pdf_2872912": {
+      "id": "0513_ch07_accessible_pdf_2872912",
+      "name": "0513_ch07_accessible.pdf",
+      "mastery": "reviewing",
+      "notes": "Chapter 7: Social, Mobile, and Local Marketing\n\nKey Focus Areas:\n- Focuses on the social-mobile-local nexus, driven by the explosive growth of mobile devices and real-time connectivity.\n- Social marketing goals shift from standard message delivery to encouraging conversations, engagement, and brand community strength.\n- Main social channels: Facebook, Instagram (highly visual), TikTok (short video algorithms), Twitter, Pinterest (lifestyle boards), LinkedIn.\n- Mobile ads account for over 75% of digital ad spend.\n- Local marketing uses geo-aware (location-based) and proximity marketing (geofenced alerts) to target nearby buyers.",
+      "concepts": [
+        {
+          "id": "ch7_c1",
+          "term": "Dark Social",
+          "definition": "The sharing of content outside of major social networks, such as via email, text message, or instant messaging."
+        },
+        {
+          "id": "ch7_c2",
+          "term": "Proximity Marketing",
+          "definition": "Identifying a perimeter (geofence) around a physical location and targeting ads and recommendations within that perimeter."
+        },
+        {
+          "id": "ch7_c3",
+          "term": "Amplification",
+          "definition": "A social marketing metric that measures the rate at which visitors share likes, comments, and posts, expanding reach."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ch7_q1",
+          "question": "What is the primary goal of social marketing compared to traditional online marketing?",
+          "options": [
+            "Delivering a corporate message to the maximum number of consumers",
+            "Encouraging conversations, engagement, and building communities of fans",
+            "Minimizing advertising cost-per-click and impressions",
+            "Optimizing desktop-based search engine results"
+          ],
+          "correct": "B",
+          "explanation": "Slide 3 and Slide 6 explain that while traditional online marketing focused on delivering corporate messages, social marketing aims to encourage consumers to become fans, enter conversations, and build community."
+        },
+        {
+          "id": "ch7_q2",
+          "question": "Which of the following is defined as 'Dark Social' in digital marketing?",
+          "options": [
+            "Using artificial intelligence to hide sponsored ads as organic content",
+            "Sharing of content outside of major social networks, such as via email, text message, or instant messaging",
+            "Social media marketing that targets illegal or unauthorized products",
+            "Negative user-generated content that damages a brand's reputation"
+          ],
+          "correct": "B",
+          "explanation": "Slide 8 defines dark social as sharing of content outside of major social networks (e.g. email, IM, texts)."
+        },
+        {
+          "id": "ch7_q3",
+          "question": "What is the key difference between 'geo-aware' and 'proximity' local marketing techniques?",
+          "options": [
+            "Geo-aware is for social networks, while proximity is for mobile browsers.",
+            "Geo-aware identifies a device's general location to target ads, while proximity targets users within a specific perimeter around a location.",
+            "Geo-aware targets users based on GPS, while proximity targets users based on IP address.",
+            "Geo-aware is online, while proximity is offline-only."
+          ],
+          "correct": "B",
+          "explanation": "Slide 57 explains that geo-aware techniques identify the location of a user's device and target ads, while proximity marketing identifies a perimeter around a location and targets recommendations within that perimeter."
+        },
+        {
+          "id": "ch7_q4",
+          "question": "In social marketing metrics, what does 'amplification' measure?",
+          "options": [
+            "The number of unique visitors to a page",
+            "The percentage of users who make a purchase",
+            "The rate at which visitors share likes and comments with their friends, extending reach",
+            "The size of the stable community of active fans"
+          ],
+          "correct": "C",
+          "explanation": "Slide 9 defines amplification (reach) as encouraging visitors to share their likes and comments with their friends."
+        },
+        {
+          "id": "ch7_q5",
+          "question": "What is a Branded Hashtag Challenge on TikTok?",
+          "options": [
+            "A competition where users try to find hidden discounts",
+            "An advertising format where brands invite users to create and share content around a specific hashtag",
+            "A program where TikTok paid creators compete for views",
+            "An algorithm that ranks posts by the number of hashtags used"
+          ],
+          "correct": "B",
+          "explanation": "Slide 26 defines a Branded Hashtag Challenge as an interactive advertising format where brands invite users to create and share content around a specific branded hashtag, driving user-generated content (UGC)."
+        }
+      ]
+    },
+    "0506_ch09_accessible_pdf_733999": {
+      "id": "0506_ch09_accessible_pdf_733999",
+      "name": "0506_ch09_accessible.pdf",
+      "mastery": "reviewing",
+      "notes": "Chapter 9: E-commerce Retail and Services\n\nKey Focus Areas:\n- Focuses on retail and service industries (finance, travel, jobs, real estate).\n- Business viability is assessed through strategic analysis (barriers to entry, suppliers, customers, substitutes, value chains) and financial analysis (revenues, gross margin, operating margin, balance sheets, working capital).\n- Four main online retail business models: Virtual merchants (pure-play), Omni-channel (bricks-and-clicks), Catalog merchants, and Manufacturer-direct.\n- Online travel is highly successful because travel is an information-intensive, digital product that does not require inventory.\n- On-demand service platforms (Uber, Airbnb) act as disruptors using reputation/review engines.",
+      "concepts": [
+        {
+          "id": "ch9_c1",
+          "term": "Strategic Analysis",
+          "definition": "A business analysis approach that focuses on both the external industry structure (barriers, suppliers, competition) and the firm's internal capabilities."
+        },
+        {
+          "id": "ch9_c2",
+          "term": "Working Capital",
+          "definition": "A financial metric computed as a firm's current assets minus its current liabilities, indicating short-term liquidity."
+        },
+        {
+          "id": "ch9_c3",
+          "term": "On-demand Services",
+          "definition": "Platforms that allow users to share or lease assets and resources (cars, lodging, labor) dynamically, collecting fees from buyers/sellers."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ch9_q1",
+          "question": "In analyzing the economic viability of an online firm, what is the primary focus of 'Strategic Analysis'?",
+          "options": [
+            "Reviewing the statement of operations and EBITDA",
+            "Evaluating assets, liabilities, and working capital on the balance sheet",
+            "Focusing on both the industry structure and the firm's specific core competencies",
+            "Measuring short-term transaction volumes"
+          ],
+          "correct": "C",
+          "explanation": "Slide 38 and Slides 51-66 explain that strategic analysis focuses on key industry factors (barriers, suppliers, customers, substitutes) and firm-specific factors (value chain, core competencies, synergies)."
+        },
+        {
+          "id": "ch9_q2",
+          "question": "How is a firm's 'Working Capital' calculated on a balance sheet?",
+          "options": [
+            "Total Assets minus Long-Term Debt",
+            "Revenues minus Operating Expenses",
+            "Current Assets minus Current Liabilities",
+            "Gross Margin divided by Sales Revenue"
+          ],
+          "correct": "C",
+          "explanation": "Slide 102 defines working capital as the firm's current assets minus its current liabilities."
+        },
+        {
+          "id": "ch9_q3",
+          "question": "Which online retail business model is characterized by a network of physical stores as the primary channel but also includes online operations?",
+          "options": [
+            "Virtual merchants",
+            "Omnichannel merchants (bricks-and-clicks)",
+            "Manufacturer-direct",
+            "Catalog merchants"
+          ],
+          "correct": "B",
+          "explanation": "Slide 309 defines omnichannel merchants as having a network of physical stores as their primary retail channel, but also having online operations (e.g. Walmart, Target)."
+        },
+        {
+          "id": "ch9_q4",
+          "question": "What represents the primary challenge for 'Manufacturer-Direct' online models?",
+          "options": [
+            "High cost of physical store buildings and staff",
+            "Print and mailing costs of national catalogs",
+            "Channel conflict and switching from a supply-push to a demand-pull model",
+            "Lack of sophisticated collection technologies"
+          ],
+          "correct": "C",
+          "explanation": "Slide 329 states that manufacturer-direct firms face challenges of channel conflict and switching from a supply-push model to a demand-pull model."
+        },
+        {
+          "id": "ch9_q5",
+          "question": "Why are online travel services highly successful online compared to other service segments?",
+          "options": [
+            "Travel is an information-intensive, digital product that does not require inventory.",
+            "Customers always prefer offline travel agents over mobile apps.",
+            "Travel services do not face any meta-search price competition.",
+            "Travel requires physical store presence for document verification."
+          ],
+          "correct": "A",
+          "explanation": "Slide 523 and Slide 527 explain that travel is popular because it is an information-intensive and digital product (planning, reserving, paying online) and does not require inventory or expensive physical offices."
+        }
+      ]
+    }
+  }
+}

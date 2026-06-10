@@ -1,0 +1,6 @@
+node_modules/
+*_text.txt
+extract.js
+.system_generated/
+.DS_Store
+dist/

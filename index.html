@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Exam Prep Pro</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Dashboard Header -->
+        <header class="app-header">
+            <div class="logo-area">
+                <i data-lucide="graduation-cap" class="logo-icon"></i>
+                <div class="logo-text">
+                    <h1>E-Commerce Prep</h1>
+                    <span>Final Exam Study Engine</span>
+                </div>
+            </div>
+            
+            <div class="stats-dashboard">
+                <div class="stat-card">
+                    <span class="stat-label">Total Progress</span>
+                    <div class="stat-progress-container">
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" id="readiness-bar" style="width: 0%"></div>
+                        </div>
+                        <span class="stat-value" id="readiness-value">0%</span>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <span class="stat-label">Exam Average</span>
+                    <span class="stat-value text-accent" id="quiz-avg-value">N/A</span>
+                </div>
+                
+                <div class="stat-card">
+                    <span class="stat-label">Tests Completed</span>
+                    <span class="stat-value" id="tests-taken-count">0</span>
+                </div>
+            </div>
+
+            <div class="header-nav">
+                <button class="nav-tab-btn active" id="tab-dash-btn">
+                    <i data-lucide="layout-dashboard"></i> Dashboard
+                </button>
+                <button class="nav-tab-btn" id="tab-study-btn">
+                    <i data-lucide="book-open"></i> Study Guide
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Body Workspace -->
+        <main class="main-layout">
+            <!-- TAB 1: DASHBOARD VIEW -->
+            <section class="tab-content active" id="view-dashboard">
+                <div class="dashboard-banner">
+                    <h2>Prepare For Your E-commerce Final Exam</h2>
+                    <p>Select a specific chapter quiz below or generate a full-length Master Mock Exam to simulate the real test environment.</p>
+                </div>
+
+                <div class="dashboard-grid">
+                    <!-- Chapter 6 Card -->
+                    <div class="chapter-card" id="card-ch6">
+                        <div class="card-tag">Chapter 6</div>
+                        <div class="card-title-row">
+                            <h3>Marketing & Advertising</h3>
+                            <span class="q-badge">25 Questions</span>
+                        </div>
+                        <p class="card-desc">Covers the online purchasing decision process (Awareness to Post-Purchase), trust and utility, search marketing (SEM, SEO, PPC), display ads, e-mail marketing, behavioral targeting, versioning, bundling, and web analytics (cookies, warehouses, metrics).</p>
+                        <div class="card-footer">
+                            <div class="high-score-container">
+                                <span>High Score:</span>
+                                <strong id="score-ch6">N/A</strong>
+                            </div>
+                            <button class="btn btn-primary btn-sm btn-start-quiz" data-chapter="6">
+                                <i data-lucide="play"></i> Start Quiz
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Chapter 7 Card -->
+                    <div class="chapter-card" id="card-ch7">
+                        <div class="card-tag">Chapter 7</div>
+                        <div class="card-title-row">
+                            <h3>Social, Mobile, Local</h3>
+                            <span class="q-badge">25 Questions</span>
+                        </div>
+                        <p class="card-desc">Explores the social-mobile-local nexus. Covers the social marketing process (fan acquisition to amplification), Facebook marketing, Instagram product tags, TikTok hashtag challenges, Twitter promotions, Pinterest boards, mobile ad formats (AdMob), and location-based local services (geo-aware vs proximity geofencing).</p>
+                        <div class="card-footer">
+                            <div class="high-score-container">
+                                <span>High Score:</span>
+                                <strong id="score-ch7">N/A</strong>
+                            </div>
+                            <button class="btn btn-primary btn-sm btn-start-quiz" data-chapter="7">
+                                <i data-lucide="play"></i> Start Quiz
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Chapter 9 Card -->
+                    <div class="chapter-card" id="card-ch9">
+                        <div class="card-tag">Chapter 9</div>
+                        <div class="card-title-row">
+                            <h3>Retail and Services</h3>
+                            <span class="q-badge">25 Questions</span>
+                        </div>
+                        <p class="card-desc">Covers firm economic viability (strategic and financial analysis, working capital), retail business models (virtual, omnichannel, manufacturer-direct, catalog), online financial services (neobanks, robo-advisors), online travel services, online recruitment, and on-demand sharing platform economics.</p>
+                        <div class="card-footer">
+                            <div class="high-score-container">
+                                <span>High Score:</span>
+                                <strong id="score-ch9">N/A</strong>
+                            </div>
+                            <button class="btn btn-primary btn-sm btn-start-quiz" data-chapter="9">
+                                <i data-lucide="play"></i> Start Quiz
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Master Mock Exam Card (Full Grid Width) -->
+                    <div class="chapter-card mock-exam-card">
+                        <div class="mock-card-glow"></div>
+                        <div class="mock-content">
+                            <div class="card-tag tag-accent">Master Exam</div>
+                            <div class="card-title-row">
+                                <h3>Full Master Mock Exam</h3>
+                                <span class="q-badge bg-accent">30 Blended Questions</span>
+                            </div>
+                            <p class="card-desc">Generate a comprehensive, timed exam pulling 30 randomized questions from Chapters 6, 7, and 9. Simulates the actual final exam pressure. Time limit: 30 minutes.</p>
+                            <div class="card-footer">
+                                <div class="high-score-container">
+                                    <span>High Score:</span>
+                                    <strong id="score-mock">N/A</strong>
+                                </div>
+                                <button class="btn btn-accent btn-start-quiz" data-chapter="mock">
+                                    <i data-lucide="sparkles"></i> Generate Mock Exam
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Score Board Details -->
+                <div class="scoreboard-section" id="score-log-card" style="display: none;">
+                    <h3>Recent Exam Attempts</h3>
+                    <div class="attempts-table-wrapper">
+                        <table class="attempts-table">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Exam Scope</th>
+                                    <th>Score</th>
+                                    <th>Percentage</th>
+                                    <th>Time Elapsed</th>
+                                </tr>
+                            </thead>
+                            <tbody id="attempts-log-tbody">
+                                <!-- Dynamic rows -->
+                            </tbody>
+                        </table>
+                    </div>
+                    <button class="btn btn-link btn-xs m-t-sm" id="btn-reset-scores">
+                        <i data-lucide="trash-2"></i> Reset Performance Records
+                    </button>
+                    <button class="btn btn-link btn-xs m-t-sm" id="btn-export-progress">
+                        <i data-lucide="download"></i> Export Progress
+                    </button>
+                    <button class="btn btn-link btn-xs m-t-sm" id="btn-import-progress-trigger">
+                        <i data-lucide="upload"></i> Import Progress
+                    </button>
+                    <input type="file" id="import-progress-input" accept=".json" style="display: none;">
+                </div>
+            </section>
+
+            <!-- TAB 2: STUDY GUIDE VIEW -->
+            <section class="tab-content" id="view-study">
+                <div class="study-guide-header">
+                    <h2>E-commerce Core Cheat Sheet</h2>
+                    <p>An aggregated summary of core definitions, frameworks, and statistics directly taken from the lecture materials. Great for quick reviews or printing.</p>
+                    <button class="btn btn-secondary btn-sm" id="btn-print-guide">
+                        <i data-lucide="printer"></i> Print Cheat Sheet
+                    </button>
+                </div>
+
+                <div class="cheat-sheet-layout">
+                    <!-- Chapter 6 Study -->
+                    <div class="study-section">
+                        <div class="section-tag">Chapter 6</div>
+                        <h3>E-commerce Marketing & Advertising</h3>
+                        
+                        <div class="study-grid">
+                            <div class="study-guide-card">
+                                <h4>Purchasing Decision Process</h4>
+                                <ol>
+                                    <li><strong>Awareness of need</strong>: Realizing a want/need exists.</li>
+                                    <li><strong>Search for information</strong>: Investigating options (supported heavily by SEM).</li>
+                                    <li><strong>Evaluation of alternatives</strong>: Comparing features and prices.</li>
+                                    <li><strong>Actual purchase decision</strong>: Choosing vendor and executing buy.</li>
+                                    <li><strong>Post-purchase contact</strong>: Ongoing relation, customer service, reviews.</li>
+                                </ol>
+                            </div>
+
+                            <div class="study-guide-card">
+                                <h4>Key Concepts & Terms</h4>
+                                <ul>
+                                    <li><strong>Clickstream Behavior</strong>: The digital trail that consumers establish as they move about the web.</li>
+                                    <li><strong>Behavioral Targeting</strong>: Using online and offline behavior of consumers to adjust the advertising messages delivered to them online.</li>
+                                    <li><strong>Versioning</strong>: Creating multiple versions of information goods and selling them to different segments at different prices.</li>
+                                    <li><strong>Data Lake</strong>: A repository of raw unstructured or structured data that has not yet been analyzed.</li>
+                                    <li><strong>Click Fraud</strong>: Competitor clicks on search ads, forcing the advertiser to pay without making legitimate purchases.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="study-guide-card m-t-sm">
+                            <h4>Important Marketing Frameworks</h4>
+                            <p><strong>Trust and Utility:</strong> The two most important factors shaping the decision to purchase online. utility includes better prices, convenience, and speed; trust depends on reputation for honesty, fairness, and perceived credibility.</p>
+                            <p class="m-t-xs"><strong>Traditional vs. Internet Marketing:</strong> Internet marketing is highly <em>personalized</em>, <em>participatory</em>, <em>peer-to-peer</em>, and <em>communal</em>. Display video ads are statistically far more effective than standard banner ads.</p>
+                        </div>
+                    </div>
+
+                    <!-- Chapter 7 Study -->
+                    <div class="study-section">
+                        <div class="section-tag">Chapter 7</div>
+                        <h3>Social, Mobile, and Local Marketing</h3>
+                        
+                        <div class="study-grid">
+                            <div class="study-guide-card">
+                                <h4>Social Marketing Process</h4>
+                                <ul>
+                                    <li><strong>Fan Acquisition</strong>: Using ads to attract people to brand/fan pages.</li>
+                                    <li><strong>Engagement</strong>: Encouraging visitors to interact with content/brand (measured by conversation rate).</li>
+                                    <li><strong>Amplification</strong>: Encouraging visitors to share likes/comments with friends, extending reach.</li>
+                                    <li><strong>Community</strong>: Building a stable group of fans who communicate with one another.</li>
+                                    <li><strong>Brand Strength/Sales</strong>: Converting social engagement into revenue metrics.</li>
+                                </ul>
+                            </div>
+
+                            <div class="study-guide-card">
+                                <h4>Key Concepts & Terms</h4>
+                                <ul>
+                                    <li><strong>Social-Mobile-Local Nexus</strong>: Strong ties between consumer use of social networks, mobile devices, and local shopping.</li>
+                                    <li><strong>Dark Social</strong>: Sharing of content outside of major social networks (e.g. email, texts, instant messages).</li>
+                                    <li><strong>Branded Hashtag Challenge</strong>: TikTok format inviting users to create content around a branded hashtag (e.g. Pepsi Pakistan).</li>
+                                    <li><strong>Proximity Marketing</strong>: Identifying a perimeter (geofence) around a location and targeting ads to users inside it.</li>
+                                    <li><strong>Social Density</strong>: The number of interactions among members of a group.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="study-guide-card m-t-sm">
+                            <h4>Mobile and Local Insights</h4>
+                            <p><strong>Mobile Usage:</strong> Users spend almost 4 times the amount of time in mobile apps compared to mobile browsers. Google dominates mobile search, while Meta dominates mobile display ads.</p>
+                            <p class="m-t-xs"><strong>Local Conversion:</strong> More than 80% of U.S. consumers search for local products on mobile; 50% of smartphone users visit a physical store within 1 day of a local search, and 18% make a purchase.</p>
+                        </div>
+                    </div>
+
+                    <!-- Chapter 9 Study -->
+                    <div class="study-section">
+                        <div class="section-tag">Chapter 9</div>
+                        <h3>E-commerce Retail and Services</h3>
+                        
+                        <div class="study-grid">
+                            <div class="study-guide-card">
+                                <h4>Viability Analysis Factors</h4>
+                                <ul>
+                                    <li><strong>Strategic Analysis</strong>: Focuses on barriers to entry, supplier power, customer power, substitutes, and firm value chain.</li>
+                                    <li><strong>Financial Analysis</strong>: Operations (revenues, cost of sales, gross margin, operating margin, EBITDA) and Balance Sheets (assets, current assets, liabilities, debt, working capital).</li>
+                                    <li><strong>Working Capital Formula</strong>: Current Assets minus Current Liabilities.</li>
+                                </ul>
+                            </div>
+
+                            <div class="study-guide-card">
+                                <h4>Retail Business Models</h4>
+                                <ul>
+                                    <li><strong>Virtual Merchants</strong>: Single-channel online stores (e.g., Amazon, Blue Nile, Wayfair).</li>
+                                    <li><strong>Omnichannel Merchants</strong>: Physical stores with online operations (e.g., Walmart, Macy's, Target).</li>
+                                    <li><strong>Manufacturer-Direct</strong>: Selling directly from factory to consumer (e.g., Apple, Dell, Warby Parker). Faces channel conflicts.</li>
+                                    <li><strong>Catalog Merchants</strong>: National mail-order catalog firms with online shops (e.g., Lands' End).</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="study-guide-card m-t-sm">
+                            <h4>Service Sector Trends</h4>
+                            <p><strong>Online Financials:</strong> Dominated by neobanks (independent digital-only banks like Rakuten Bank), fintech disruptors, and robo-advisors (Betterment, Wealthfront).</p>
+                            <p class="m-t-xs"><strong>Online Travel & Jobs:</strong> Travel is highly suited for e-commerce because it is an information-intensive digital product with no inventory. Consolidated by giants (Expedia owns Hotels.com, Trivago, Orbitz). Job recruitment is dominated by LinkedIn, CareerBuilder, and aggregators like Indeed.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- FULLSCREEN QUIZ PLAYER VIEW -->
+        <div class="quiz-player-overlay" id="quiz-player" style="display: none;">
+            <div class="quiz-container-card">
+                <div class="quiz-header">
+                    <div class="quiz-scope" id="active-quiz-scope">Chapter 6 Quiz</div>
+                    <div class="quiz-timer">
+                        <i data-lucide="clock"></i>
+                        <span id="quiz-timer-text">00:00</span>
+                    </div>
+                    <div class="quiz-progress-text">
+                        Question <span id="quiz-current-num">1</span> of <span id="quiz-total-num">10</span>
+                    </div>
+                </div>
+                
+                <div class="quiz-progress-track">
+                    <div class="quiz-progress-fill" id="quiz-progress-bar" style="width: 10%"></div>
+                </div>
+
+                <div class="quiz-question-box">
+                    <h2 id="quiz-question-text">Sample question text goes here?</h2>
+                </div>
+
+                <div class="quiz-options-list" id="quiz-options-container">
+                    <!-- Dynamic Options -->
+                </div>
+
+                <!-- Explanation Drawer -->
+                <div class="quiz-explanation-box" id="quiz-explanation-panel" style="display: none;">
+                    <div class="explanation-title">
+                        <i data-lucide="help-circle"></i> Explanation (Slide Reference)
+                    </div>
+                    <p id="quiz-explanation-text">Explanation details...</p>
+                </div>
+
+                <div class="quiz-footer">
+                    <button class="btn btn-secondary" id="btn-quit-quiz">Quit Quiz</button>
+                    <button class="btn btn-primary" id="btn-next-question" disabled>Next Question</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- SCORE RESULTS OVERLAY -->
+        <div class="quiz-player-overlay" id="quiz-score" style="display: none;">
+            <div class="quiz-container-card score-card">
+                <i data-lucide="award" class="score-hero-icon"></i>
+                <h2 id="score-grade-title">Excellent Mastery! 🎓</h2>
+                <p>You completed the practice test successfully.</p>
+                
+                <div class="score-circle-container">
+                    <div class="score-circle">
+                        <span class="score-pct" id="score-pct-value">80%</span>
+                        <span class="score-fraction" id="score-fraction-value">8 / 10</span>
+                    </div>
+                </div>
+
+                <div class="score-details">
+                    <div class="score-detail-item">
+                        <span>Chapter Scope:</span>
+                        <strong id="score-scope-label">Chapter 6</strong>
+                    </div>
+                    <div class="score-detail-item">
+                        <span>Time Taken:</span>
+                        <strong id="score-time-elapsed">02:45</strong>
+                    </div>
+                    <div class="score-detail-item">
+                        <span>Correct Answers:</span>
+                        <strong class="text-success" id="score-correct-count">8</strong>
+                    </div>
+                    <div class="score-detail-item">
+                        <span>Incorrect Answers:</span>
+                        <strong class="text-danger" id="score-incorrect-count">2</strong>
+                    </div>
+                </div>
+
+                <button class="btn btn-accent btn-block" id="btn-close-score">Back to Dashboard</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript script link -->
+    <script src="app.js"></script>
+</body>
+</html>
